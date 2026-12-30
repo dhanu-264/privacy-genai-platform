@@ -1,0 +1,32 @@
+{"text":"rahul sharma asked for a statement","pii":[["PERSON","rahul sharma"]]}
+{"text":"Please call Lakshmi about the loan","pii":[["PERSON","Lakshmi"]]}
+{"text":"Send it to Venkatesh Iyer today","pii":[["PERSON","Venkatesh Iyer"]]}
+{"text":"customer name: sunita reddy","pii":[["PERSON","sunita reddy"]]}
+{"text":"Forward the file to Gurpreet for review","pii":[["PERSON","Gurpreet"]]}
+{"text":"Nominee is Farhan Qureshi, spouse","pii":[["PERSON","Farhan Qureshi"]]}
+{"text":"Thanks, Ananya","pii":[["PERSON","Ananya"]]}
+{"text":"DOB 14/03/1991","pii":[["DOB","14/03/1991"]]}
+{"text":"Date of birth: 2 January 1985","pii":[["DOB","2 January 1985"]]}
+{"text":"She was born on 1990-07-23 in Kochi","pii":[["DOB","1990-07-23"]]}
+{"text":"passport K1234567","pii":[["PASSPORT","K1234567"]]}
+{"text":"Passport No: M7654321 expires soon","pii":[["PASSPORT","M7654321"]]}
+{"text":"account ending 4321","pii":[["ACCOUNT","4321"]]}
+{"text":"A/c XXXX5678 was debited","pii":[["ACCOUNT","XXXX5678"]]}
+{"text":"card ending in 9876","pii":[["CARD","9876"]]}
+{"text":"email me: rahul at example dot com","pii":[["EMAIL","rahul at example dot com"]]}
+{"text":"write to priya[at]example[dot]org","pii":[["EMAIL","priya[at]example[dot]org"]]}
+{"text":"Ring 080 4123 4567 after lunch","pii":[["PHONE","080 4123 4567"]]}
+{"text":"She lives at 14 Nehru Street, Chennai","pii":[["ADDRESS","14 Nehru Street, Chennai"]]}
+{"text":"Deliver to B-12, Sector 62, Noida","pii":[["ADDRESS","B-12, Sector 62, Noida"]]}
+{"text":"pan abcde1234f on file","pii":[["PAN","abcde1234f"]]}
+{"text":"Aadhaar 2345 6789 0124","pii":[["AADHAAR","2345 6789 0124"]]}
+{"text":"A/c 001234567890 IFSC HDFC0001234","pii":[["ACCOUNT","001234567890"],["IFSC","HDFC0001234"]]}
+{"text":"MRN: HSP-0045821 admitted","pii":[["MEDICAL_ID","HSP-0045821"]]}
+{"text":"Meeting on Friday about Home Loan rates","pii":[]}
+{"text":"The invoice dated 14/03/2026 is overdue","pii":[]}
+{"text":"Revenue grew to 4321 crore this year","pii":[]}
+{"text":"Policy says laptops must be encrypted","pii":[]}
+{"text":"The loan ending in March needs renewal","pii":[]}
+{"text":"Look at the dot com boom of 2000","pii":[]}
+{"text":"Salary account holders get a fee waiver","pii":[]}
+{"text":"Submit Form 16 and the bank statement","pii":[]}

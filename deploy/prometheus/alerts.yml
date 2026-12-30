@@ -1,0 +1,9 @@
+groups:
+  - name: gateway
+    rules:
+      - alert: GatewayDown
+        expr: up{job="gateway"} == 0
+        for: 2m
+      - alert: HighFailureRate
+        expr: sum(rate(gateway_requests_total{status="failed"}[5m])) / sum(rate(gateway_requests_total[5m])) > 0.05
+        for: 10m

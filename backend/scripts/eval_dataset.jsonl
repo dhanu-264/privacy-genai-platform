@@ -1,0 +1,5 @@
+{"id":"bank-1","prompt":"Summarise: The borrower requests INR 500000 over 36 months to buy farm equipment.","expected":["500000","36","equipment"]}
+{"id":"bank-2","prompt":"Revenue was 120 crore and expenses 90 crore. What was the operating surplus?","expected":["30"]}
+{"id":"health-1","prompt":"Summarise: Patient admitted with fever for 3 days, treated with fluids, discharged stable.","expected":["fever","stable"]}
+{"id":"policy-1","prompt":"Policy: laptops must be encrypted and lost devices reported within 24 hours. How fast must a loss be reported?","expected":["24"]}
+{"id":"insure-1","prompt":"A claim of 40000 has a deductible of 5000. What amount is payable?","expected":["35000"]}

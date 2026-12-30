@@ -1,0 +1,13 @@
+# Optional vLLM backend (NVIDIA GPU + container toolkit). Model files must already be in ./models.
+services:
+  vllm:
+    image: vllm/vllm-openai:v0.6.6
+    command: ["--model", "/models/${VLLM_MODEL_DIR:?}", "--served-model-name", "${VLLM_MODEL_NAME:?}"]
+    environment: {HF_HUB_OFFLINE: "1", TRANSFORMERS_OFFLINE: "1"}
+    volumes: ["./models:/models:ro"]
+    ipc: host
+    deploy:
+      resources:
+        reservations:
+          devices: [{driver: nvidia, count: all, capabilities: [gpu]}]
+    networks: [inference]

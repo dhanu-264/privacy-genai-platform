@@ -1,0 +1,30 @@
+SYNTHETIC LOAN APPLICATION - FICTITIOUS DATA FOR DEMONSTRATION ONLY
+
+Applicant Name: Arjun Mehta
+Date of birth: 14 March 1991
+PAN: ABCDE1234F
+Aadhaar: 2345 6789 0124
+Phone: +91 98765 43210
+Email: arjun.mehta@example.com
+Address: Flat 402, Lotus Heights, Baner Road, Pune 411045
+Salary account number: 50100987654321
+
+Employer: Example Software Pvt Ltd (fictitious)
+Designation: Senior Analyst
+Total experience: 9 years; current employment: 7 months (probation completed)
+
+Net monthly income: INR 1,45,000
+Annual bonus (variable): INR 2,00,000
+
+Loan amount requested: INR 25,00,000
+Loan purpose: Home renovation
+Tenure requested: 60 months
+
+Existing car loan EMI: INR 18,500
+Credit card balance outstanding: INR 72,000
+One EMI payment delayed by 12 days in June 2026
+Three credit enquiries in the last 90 days
+
+Documents attached: PAN copy, last 3 salary slips
+Bank statement for 6 months not attached
+Previous year Form 16 not provided

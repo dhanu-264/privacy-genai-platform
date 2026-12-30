@@ -1,0 +1,10 @@
+.env
+certs/
+models/*
+!models/README.md
+__pycache__/
+node_modules/
+dist/
+*.db
+.pytest_cache/
+.venv/
